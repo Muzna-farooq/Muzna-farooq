@@ -37,16 +37,21 @@ The repository includes Java implementations, correctness tests, benchmark resul
 
 [Explore the project](https://github.com/Muzna-farooq/lcm-java-itemset-mining)
 
-### Constraint-Based Mining and Medical Data Analysis
+### High-Utility Itemset Mining and Algorithm Validation
 
-Collaborative academic project developed as part of the M2 DKAI programme at Université Paris-Saclay.
+Java-based implementation of high-utility itemset mining (HUIM), developed as part of a collaborative constraint-based mining project at Université Paris-Saclay.
 
-- Worked with frequent itemset mining, closed itemset mining and high-utility itemset mining.
-- Applied mining algorithms to medical datasets containing diagnoses, procedures and prescriptions.
-- Contributed to algorithm validation, experimental comparisons and correctness testing.
-- Successfully matched complete itemsets and values across 19 validation comparisons.
+My contribution focused on utility-list-based mining, transaction-weighted utility filtering, prescription data preprocessing and correctness validation against SPMF reference implementations.
 
-*Collaborative academic repository — private.*
+The public repository includes:
+
+- 511 exhaustive HUIM correctness comparisons.
+- 45,153 SPMF validation harness checks.
+- 8 successful complete-output comparisons.
+- Reproducible experiments using synthetic medical datasets.
+- Performance measurements and technical documentation.
+
+[Explore the project](https://github.com/Muzna-farooq/high-utility-itemset-mining)
 
 ## Technical Skills
 
@@ -96,4 +101,5 @@ Bachelor's in Computer Science
 ## Connect
 
 - [Portfolio](https://muzna-farooq-portfolio.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/muzna-farooq/)
 - Email: [muznafarooq21@gmail.com](mailto:muznafarooq21@gmail.com)
